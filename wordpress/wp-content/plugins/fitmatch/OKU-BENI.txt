@@ -1,0 +1,21 @@
+FITMATCH - KURULUM VE FARKLILIK AÇIKLAMASI
+
+KURULUM
+1. WordPress yönetim paneli > Eklentiler > Yeni Ekle > Eklenti Yükle
+2. fitmatch.zip dosyasını seç, Şimdi Kur, sonra Etkinleştir.
+3. Yeni bir sayfa aç (örn. "Plan Oluştur") ve içine şu kodu yaz:
+   [fitmatch randevu_url="/randevu"]
+   randevu_url yerine sitendeki randevu sayfasının adresini yaz.
+
+NE YAPIYOR (hocaya anlatım)
+- Üye boy, kilo, yaş, hedef, seviye ve haftalık gün sayısını girer.
+- Sistem anında hesaplar: beden kitle indeksi, günlük kalori (Mifflin-St Jeor formülü), su ve protein ihtiyacı.
+- Hedefe ve seviyeye göre 7 günlük kişisel antrenman planı üretir (set/tekrar seviyeye göre değişir).
+- Seçime göre bireysel PT, grup dersi veya ikisini birlikte önerir ve randevu sayfasına yönlendirir.
+- Üye her antrenmanı "Tamamladım" ile işaretler; haftalık ilerleme çubuğu ve rozetler (1, 5, 15, 30 seans) dinamik güncellenir.
+- Plan yazdırılabilir. Veriler sunucuya gitmez, tarayıcıda (localStorage) saklanır.
+
+DOSYALAR
+fitmatch/fitmatch.php        -> eklenti ana dosyası ve [fitmatch] shortcode
+fitmatch/assets/fitmatch.js  -> dinamik hesaplama ve plan üretimi
+fitmatch/assets/fitmatch.css -> tasarım

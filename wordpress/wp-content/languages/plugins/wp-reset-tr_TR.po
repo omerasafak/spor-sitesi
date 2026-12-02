@@ -1,0 +1,506 @@
+# Translation of Plugins - WP Reset - Stable (latest release) in Turkish
+# This file is distributed under the same license as the Plugins - WP Reset - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-10-17 01:46:37+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n > 1;\n"
+"X-Generator: GlotPress/4.1.0\n"
+"Language: tr\n"
+"Project-Id-Version: Plugins - WP Reset - Stable (latest release)\n"
+
+#. translators: %s is replaced with the link to the documentation page
+#: wp-reset.php:2108
+msgid "All tools and features are explained in detail in <a href=\"%s\" target=\"_blank\">the documentation</a>. We did our best to describe how things work on both the code level and an \"average user\" level."
+msgstr "Tüm araçlar ve özellikler <a href=\"%s\" target=\"_blank\">belgelerde</a> ayrıntılı olarak açıklanmıştır. İşlerin hem kod düzeyinde hem de \"ortalama kullanıcı\" düzeyinde nasıl çalıştığını açıklamak için elimizden geleni yaptık."
+
+#. translators: %s is replaced with the .htaccess file path
+#: wp-reset.php:2030
+msgid "This action deletes the .htaccess file located in <code>%s</code><br><b>There is NO UNDO. WP Reset does not make any file backups.</b></p>"
+msgstr "Bu eylem, <code>%s</code> konumunda bulunan .htaccess dosyasını siler<br> <b>BUNU GERİ ALAMAZSINIZ. WP Reset herhangi bir dosya yedeklemesi yapmaz.</b></p>"
+
+#. translators: %d is replaced with the number of custom tables
+#: wp-reset.php:1974
+msgid "The following %d custom tables are affected by this tool: "
+msgstr "Aşağıdaki %d özel tablo bu araçtan etkileniyor: "
+
+#. translators: %s is replaced with the table prefix
+#: wp-reset.php:1971
+msgid "This action affects only custom tables with <code>%s</code> prefix. Core WP tables and other tables in the database that do not have that prefix will not be deleted/emptied. Deleting (dropping) tables completely removes them from the database. Emptying (truncating) removes all content from them, but keeps the structure intact.<br>Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before deleting custom tables\">create a snapshot</a> before using this tool if you want to be able to undo its actions.</p>"
+msgstr "Bu eylem yalnızca <code>%s</code> önekine sahip özel tabloları etkiler. Bu öneki olmayan çekirdek WP tabloları ve veritabanındaki diğer tablolar silinmez/boşaltılmaz. Tabloları silmek (bırakmak) onları veritabanından tamamen kaldırır. Boşaltmak (kesmek) ise içlerindeki tüm içeriği kaldırır ancak yapıyı olduğu gibi korur.<br> Bu aracı kullanmadan önce, eylemlerini geri alabilmek istiyorsanız, her zaman <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before deleting custom tables\">bir anlık görüntü oluşturun</a> .</p>"
+
+#. translators: %s is replaced with the currently active theme name
+#: wp-reset.php:1905
+msgid "All themes will be deleted. Including the currently active theme - %s.<br><b>There is NO UNDO. WP Reset does not make any file backups.</b>"
+msgstr "Tüm temalar silinecek. Şu anda etkin olan %s teması da dahil.<br> <b>BU İŞLEMİ GERİ ALAMAZSINIZ. WP Reset herhangi bir dosya yedeklemesi yapmaz.</b>"
+
+#. translators: %1$s is replaced with the uploads folder path, %2$s is replaced
+#. with the URL to WordPress Media upload page
+#: wp-reset.php:1942
+msgid "All files in <code>%1$s</code> folder will be deleted. Including folders and subfolders, and files in subfolders. Files associated with <a href=\"%2$s\">media</a> entries will be deleted too.<br><b>There is NO UNDO. WP Reset does not make any file backups.</b>"
+msgstr "<code>%1$s</code> klasöründeki tüm dosyalar silinecektir. Alt klasörler ve alt klasörlerdeki dosyalar dahil. <a href=\"%2$s\">Ortam</a> girişleriyle ilişkili dosyalar da silinecektir.<br><b>BU İŞLEMİ GERİ ALAMAZSINIZ. WP Reset herhangi bir dosya yedeklemesi yapmaz.</b>"
+
+#: wp-reset.php:266
+msgid "Unknown Notice."
+msgstr "Bilinmeyen bildirim."
+
+#. translators: %s is replaced with "reset"
+#: wp-reset.php:1737
+msgid "Type in: %s"
+msgstr "Şunu yazın: %s"
+
+#: wp-reset.php:1547
+msgid "Thank you for purchasing WP Reset PRO!"
+msgstr "WP Reset PRO'yu satın aldığınız için teşekkür ederiz!"
+
+#: wp-reset.php:2164
+msgid "WP Reset PRO"
+msgstr "WP Reset PRO"
+
+#: wp-reset.php:2175
+msgid "Activate PRO License"
+msgstr "PRO lisansını etkinleştir"
+
+#: wp-reset.php:2137
+msgid "Premium Email Support"
+msgstr "Premium E-posta Desteği"
+
+#: wp-reset.php:391
+msgid "Snapshot created"
+msgstr "Anlık görüntü oluşturuldu"
+
+#: wp-reset.php:395
+msgid "Enter snapshot name or brief description"
+msgstr "Anlık görüntü adını veya kısa açıklamayı girin"
+
+#: wp-reset.php:398
+msgid "Activating"
+msgstr "Etkinleştiriliyor"
+
+#: wp-reset.php:399
+msgid "Deactivating"
+msgstr "Devre dışı bırakılıyor"
+
+#: wp-reset.php:400
+msgid "Deleting"
+msgstr "Siliniyor"
+
+#: wp-reset.php:401
+msgid "Installing"
+msgstr "Yükleniyor"
+
+#: wp-reset.php:404
+msgid "Could not delete"
+msgstr "Silinemedi"
+
+#: wp-reset.php:1458
+msgid "PRO"
+msgstr "PRO"
+
+#: wp-reset.php:1667
+msgid "remember, always <b>make a backup first</b> or use <a href=\"#\" class=\"change-tab\" data-tab=\"2\">snapshots</a>"
+msgstr "unutmayın, her zaman <b>önce bir yedekleme yapın</b> veya <a href=\"#\" class=\"change-tab\" data-tab=\"2\">anlık görüntüler</a> kullanın"
+
+#: wp-reset.php:1669
+msgid "see the table above to find out what exactly will be reset or deleted"
+msgstr "tam olarak neyin sıfırlanacağını veya silineceğini öğrenmek için yukarıdaki tabloya bakın"
+
+#: wp-reset.php:1837
+msgid "Purge Cache"
+msgstr "Önbelleği Temizle"
+
+#: wp-reset.php:1713
+msgid "Options Reset"
+msgstr "Ayarları Sıfırla"
+
+#: wp-reset.php:1672
+msgid "WP Reset plugin will be reactivated if that option is chosen"
+msgstr "Bu seçenek seçilirse WP Reset eklentisi yeniden etkinleştirilecektir"
+
+#: wp-reset.php:1363
+msgid "Open documentation for this tool"
+msgstr "Bu araç için belgeleri açın"
+
+#: wp-reset.php:406
+msgid "is already installed"
+msgstr "zaten yüklenmiş"
+
+#: wp-reset.php:405
+msgid "Could not install"
+msgstr "Yükleme gerçekleştirilemedi"
+
+#: wp-reset.php:403
+msgid "Could not deactivate"
+msgstr "Devre dışı bırakılamıyor"
+
+#: wp-reset.php:402
+msgid "Could not activate"
+msgstr "Etkinleştirilemiyor"
+
+#: wp-reset.php:394
+msgid "Snapshot name or brief description, ie: before plugin install"
+msgstr "Anlık görüntü adı veya kısa açıklama, yani: eklenti yüklenmeden önce"
+
+#: wp-reset.php:392
+msgid "Creating snapshot. Please wait."
+msgstr "Anlık görüntü oluşturuluyor. Lütfen bekleyin."
+
+#: wp-reset.php:1953
+msgid "Clean wp-content Folder"
+msgstr "wp-content klasörünü temizleyin"
+
+#: wp-reset.php:1996
+msgid "Switch WP Version"
+msgstr "WP sürümünü değiştir"
+
+#: wp-reset.php:1921
+msgid "Delete MU Plugins & Drop-ins"
+msgstr "MU eklentilerini ve drop-in'lerini silme"
+
+#: wp-reset.php:1889
+msgid "Delete Widgets"
+msgstr "Bileşenleri sil"
+
+#: wp-reset.php:1856
+msgid "Delete Content"
+msgstr "İçeriği sil"
+
+#: wp-reset.php:1846
+msgid "Delete Local Data"
+msgstr "Yerel verileri sil"
+
+#: wp-reset.php:1817
+msgid "Reset User Roles"
+msgstr "Kullanıcı rollerini sıfırla"
+
+#: wp-reset.php:1706
+msgid "Reset WordPress &amp; Delete All Custom Files &amp; Data"
+msgstr "WordPress'i sıfırla ve tüm özel dosyaları ve verileri sil"
+
+#: wp-reset.php:1703
+msgid "Type <b>reset</b> in the confirmation field to confirm the reset and then click the \"Reset WordPress &amp; Delete All Custom Files &amp; Data\" button. <b>There is NO UNDO."
+msgstr "Sıfırlamayı onaylamak için onay alanına <b>reset</b> yazın ve ardından \"WordPress'i sıfırla ve tüm özel dosyaları ve verileri sil\" düğmesine tıklayın. <b>BU İŞLEM GERİ ALINAMAZ."
+
+#: wp-reset.php:1692
+msgid "Nuclear Site Reset"
+msgstr "Kapsamlı site sıfırlama"
+
+#: wp-reset.php:1665
+msgid "What happens when I run any Reset tool?"
+msgstr "Herhangi bir sıfırlama aracını çalıştırdığımda ne olur?"
+
+#: wp-reset.php:393
+msgid "Create snapshot"
+msgstr "Anlık görüntü oluşturun"
+
+#: wp-reset.php:1369
+msgid "Create Snapshot"
+msgstr "Anlık görüntü oluştur"
+
+#: wp-reset.php:1809
+msgid "All options (mods) for all themes will be reset; not just for the active theme. The tool works only for themes that use the <a href=\"https://codex.wordpress.org/Theme_Modification_API\" target=\"_blank\">WordPress theme modification API</a>. If options are saved in some other, custom way they won't be reset.<br> Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting theme options\">create a snapshot</a> before using this tool if you want to be able to undo its actions."
+msgstr "Tüm temalar için tüm seçenekler (modlar) sıfırlanacak; yalnızca etkin tema değil. Araç yalnızca <a href=\"https://codex.wordpress.org/Theme_Modification_API\" target=\"_blank\">WordPress tema değişikliği API'sini</a> kullanan temalar için çalışır. Seçenekler başka, özel bir yöntemle kaydedilmişse sıfırlanmayacaktır.<br> Bu aracı kullanmadan önce, eylemlerini geri alabilmek istiyorsanız her zaman <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting theme options\">bir anlık görüntü oluşturun</a>."
+
+#: wp-reset.php:1738
+msgid "Reset Site"
+msgstr "Siteyi Sıfırla"
+
+#: wp-reset.php:1775
+msgid "Index of Tools"
+msgstr "Araçlar Dizini"
+
+#: wp-reset.php:1733
+msgid "Type <b>reset</b> in the confirmation field to confirm the reset and then click the \"Reset WordPress\" button.<br>Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting the site\">create a snapshot</a> before resetting if you want to be able to undo."
+msgstr "Sıfırlamayı onaylamak için onay alanına <b>reset</b> yazın ve ardından \"WordPress'i Sıfırla\" butonuna tıklayın.<br> Geri alabilmek istiyorsanız, sıfırlamadan önce her zaman <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting the site\">bir anlık görüntü oluşturun</a> ."
+
+#: wp-reset.php:1594
+msgid "Please read carefully before proceeding"
+msgstr "Devam etmeden önce lütfen dikkatlice okuyunuz"
+
+#: wp-reset.php:1727
+msgid "Site Reset"
+msgstr "Site Sıfırlama"
+
+#: wp-reset.php:1668
+msgid "you will have to confirm the action one more time"
+msgstr "eylemi bir kez daha onaylamanız gerekecektir"
+
+#: wp-reset.php:388
+msgid "Clicking \"Reset WordPress\" will reset your site to default values. All content will be lost. Always <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting the site\">create a snapshot</a> if you want to be able to undo.</b>"
+msgstr "\"WordPress'i Sıfırla\"ya tıklamak sitenizi varsayılan değerlere sıfırlayacaktır. Tüm içerik kaybolacaktır. Geri alabilmek istiyorsanız her zaman <a href=\"#\" class=\"create-new-snapshot\" data-description=\"Before resetting the site\">bir anlık görüntü oluşturun</a>.</b>"
+
+#: wp-reset.php:1455 wp-reset.php:2345
+msgid "Snapshots"
+msgstr "Anlık Fotoğraflar"
+
+#. Description of the plugin
+#: wp-reset.php
+msgid "Reset the entire site or just selected parts while reserving the option to undo by using snapshots."
+msgstr "Anlık görüntüleri kullanarak geri alma seçeneğini saklı tutarak tüm siteyi veya sadece seçili bölümleri sıfırlayın."
+
+#: wp-reset.php:396
+msgid "Create a new snapshot"
+msgstr "Yeni bir anlık görüntü oluştur"
+
+#: wp-reset.php:2051
+msgid "Have a set of plugins (and themes) that you install and activate after every reset? Or on every fresh WordPress installation? Well, no more clicking install &amp; active for ten minutes! Build the collection once and install it with one click as many times as needed.</p><p>WP Reset stores collections in the cloud so they're accessible on every site you build. You can use free plugins and themes from the official repo, and PRO ones by uploading a ZIP file. We'll safely store your license keys too, so you have everything in one place."
+msgstr "Her sıfırlamadan sonra yükleyip etkinleştirdiğiniz bir eklenti (ve tema) setiniz mi var? Ya da her yeni WordPress kurulumunda? Peki, artık on dakika boyunca yükle ve etkinleştir&#39;e tıklamaya gerek yok! Koleksiyonu bir kez oluşturun ve tek tıklamayla istediğiniz zaman çokça kez yükleyin.</p><p> WP Reset koleksiyonları bulutta depolar, böylece oluşturduğunuz her sitede erişilebilir olurlar. Resmi depodan ücretsiz eklentileri ve temaları bir ZIP dosyasına yükleyerek PRO olanları kullanabilirsiniz. Lisans anahtarlarınızı da güvenli bir şekilde depolayacağız, böylece her şey tek bir yerde olacak."
+
+#: wp-reset.php:387
+msgid "Are you sure you want to reset the site?"
+msgstr "Siteyi sıfırlamak istediğinizden emin misiniz?"
+
+#: wp-reset.php:1575
+msgid "Please help us spread the word &amp; keep the plugin up-to-date"
+msgstr "Lütfen haberi yaymamıza ve eklentiyi güncel tutmamıza yardımcı olun"
+
+#: wp-reset.php:2146
+msgid "No need for donations :) If you can give us a <a href=\"https://wordpress.org/support/plugin/wp-reset/reviews/#new-post\" target=\"_blank\">five star rating</a> you'll help out more than you can imagine. A public mention <a href=\"https://twitter.com/webfactoryltd\" target=\"_blank\">@webfactoryltd</a> also does wonders. Thank you!"
+msgstr "Bağışa gerek yok :) Bize <a href=\"https://wordpress.org/support/plugin/wp-reset/reviews/#new-post\" target=\"_blank\">beş yıldızlı bir puan</a> verebilirseniz hayal edebileceğinizden daha fazla yardım etmiş olursunuz. <a href=\"https://twitter.com/webfactoryltd\" target=\"_blank\">@webfactoryltd'den</a> herkese açık bir şekilde bahsetmek de harikalar yaratır. Teşekkürler!"
+
+#: wp-reset.php:2105
+msgid "Documentation"
+msgstr "Belgeleme"
+
+#: wp-reset.php:1456
+msgid "Collections"
+msgstr "Koleksiyonlar"
+
+#: wp-reset.php:1807
+msgid "Reset Theme Options"
+msgstr "Tema ayarlarını sıfırla"
+
+#: wp-reset.php:271
+msgid "Notice is already dismissed."
+msgstr "Bildirim zaten reddedildi."
+
+#: wp-reset.php:262 wp-reset.php:848
+msgid "You are not allowed to run this action."
+msgstr "Bu eylemi çalıştırmanıza izin verilmiyor."
+
+#: wp-reset.php:2027
+msgid "Delete .htaccess File"
+msgstr ".htaccess dosyasını sil"
+
+#: wp-reset.php:1912
+msgid "Delete Plugins"
+msgstr "Eklentileri Sil"
+
+#: wp-reset.php:1984
+msgid "There are no custom tables. There's nothing for this tool to empty or delete."
+msgstr "Özel tablo yoktur. Bu aracın boşaltacağı veya sileceği hiçbir şey yoktur."
+
+#: wp-reset.php:1914
+msgid "All plugins will be deleted except for WP Reset which will remain active.<br><b>There is NO UNDO. WP Reset does not make any file backups.</b>"
+msgstr "WP Reset haricindeki tüm eklentiler silinecek, WP Reset aktif kalacak.<br> <b>BU İŞLEMİ GERİ ALAMAZSINIZ. WP Reset herhangi bir dosya yedeklemesi yapmaz.</b>"
+
+#: wp-reset.php:1902
+msgid "Delete Themes"
+msgstr "Temaları sil"
+
+#: wp-reset.php:1968
+msgid "Empty or Delete Custom Tables"
+msgstr "Özel tabloları boşalt veya sil"
+
+#: wp-reset.php:1939
+msgid "Clean uploads Folder"
+msgstr "Yüklemeler klasörünü temizle"
+
+#: wp-reset.php:1827
+msgid "Delete Transients"
+msgstr "Geçici verileri sil"
+
+#: wp-reset.php:1204
+msgid "Open WP Reset Tools"
+msgstr "WP Reset araçlarını aç"
+
+#: wp-reset.php:376
+msgid "An error has occurred."
+msgstr "Bir hata oluştu."
+
+#: wp-reset.php:2144
+msgid "Care to Help Out?"
+msgstr "Yardım Etmek İster misiniz?"
+
+#: wp-reset.php:1231
+msgid "Rate the plugin"
+msgstr "Eklentiyi değerlendir"
+
+#: wp-reset.php:1231 wp-reset.php:1577
+msgid "Rate the plugin ★★★★★"
+msgstr "Eklentiyi puanla ★★★★★"
+
+#: wp-reset.php:1563
+msgid "WP Reset is not compatible with multisite!"
+msgstr "WP Reset çoklu site ile uyumlu değildir!"
+
+#: wp-reset.php:852 wp-reset.php:1011
+msgid "Unknown tool."
+msgstr "Bilinmeyen araç."
+
+#: wp-reset.php:1454
+msgid "Tools"
+msgstr "Araçlar"
+
+#: wp-reset.php:2132
+msgid "We are very active on the <a href=\"https://wordpress.org/support/plugin/wp-reset\" target=\"_blank\">official WP Reset support forum</a>. If you found a bug, have a feature idea or just want to say hi - please drop by. We love to hear back from our users."
+msgstr "<a href=\"https://wordpress.org/support/plugin/wp-reset\" target=\"_blank\">Resmi WP Reset destek forumunda</a> çok aktifiz. Bir hata bulduysanız, bir özellik fikriniz varsa veya sadece merhaba demek istiyorsanız lütfen uğrayın. Kullanıcılarımızdan haber almaktan mutluluk duyarız."
+
+#: wp-reset.php:2130
+msgid "Public Support Forum"
+msgstr "Herkese Açık Destek Forumu"
+
+#: wp-reset.php:1372 wp-reset.php:2346
+msgid "Collapse / expand box"
+msgstr "Kutuyu daralt / genişlet"
+
+#: wp-reset.php:1732
+msgid "Reactivate all currently active plugins"
+msgstr "Şu anda etkin olan tüm eklentileri yeniden etkinleştirin"
+
+#: wp-reset.php:1701 wp-reset.php:1730
+msgid "Reactivate WP Reset plugin"
+msgstr "WP Reset eklentisini yeniden etkinleştirin"
+
+#: wp-reset.php:1719 wp-reset.php:1729
+msgid "Reactivate current theme"
+msgstr "Geçerli temayı yeniden etkinleştirin"
+
+#: wp-reset.php:1564
+msgid "Please be careful when using WP Reset with multisite enabled. It's not recommended to reset the main site. Sub-sites should be OK. We're working on making it fully compatible with WP-MU. <b>Till then please be careful.</b> Thank you for understanding."
+msgstr "Lütfen WP Reset'i çoklu site etkinleştirilmiş halde kullanırken dikkatli olun. Ana siteyi sıfırlamanız önerilmez. Alt siteler sorunsuz olmalıdır. Bunu WP-MU ile tamamen uyumlu hale getirmek için çalışıyoruz. <b>O zamana kadar lütfen dikkatli olun.</b> Anlayışınız için teşekkür ederiz."
+
+#: wp-reset.php:382
+msgid "Invalid confirmation"
+msgstr "Geçersiz onay"
+
+#: wp-reset.php:386
+msgid "Are you sure you want to proceed?"
+msgstr "Devam etmek istediğinizden emin misiniz?"
+
+#: wp-reset.php:1229 wp-reset.php:1457
+msgid "Support"
+msgstr "Destek"
+
+#: wp-reset.php:1434
+msgid "Sorry, you are not allowed to access this page."
+msgstr "Üzgünüz, bu sayfaya erişmenize izin verilmiyor."
+
+#: wp-reset.php:1675
+msgid "WP-CLI Support"
+msgstr "WP-CLI Desteği"
+
+#. Plugin URI of the plugin
+#: wp-reset.php
+msgid "https://wpreset.com/"
+msgstr "https://wpreset.com/"
+
+#. translators: %s is replaced with the literal html "<code>--yes</code>"
+#: wp-reset.php:1679
+msgid "All actions have to be confirmed. If you want to skip confirmation use the standard %s option. Please be careful and backup first."
+msgstr "Tüm eylemler onaylanmalıdır. Onaylamayı atlamak istiyorsanız standart %s seçeneğini kullanın. Lütfen dikkatli olun ve önce yedekleyin."
+
+#. translators: %s is replaced with the literal html "<code>wp help
+#. reset</code>"
+#: wp-reset.php:1677
+msgid "All tools available via GUI are available in WP-CLI as well. To get the list of commands run %s. Instead of the active user, the first user with admin privileges found in the database will be restored. "
+msgstr "GUI aracılığıyla kullanılabilen tüm araçlar WP-CLI'da da mevcuttur. Komutların listesini almak için %s komutunu çalıştırın. Etkin kullanıcı yerine, veritabanında bulunan yönetici ayrıcalıklarına sahip ilk kullanıcı geri yüklenecektir. "
+
+#: wp-reset.php:1577
+msgid "I've already rated it"
+msgstr "Zaten puanladım"
+
+#: wp-reset.php:1577
+msgid "Rate WP Reset"
+msgstr "WP Reset'i puanla"
+
+#: wp-reset.php:1576
+msgid "If you use &amp; enjoy WP Reset, <b>please rate it on WordPress.org</b>. It only takes a second and helps us keep the plugin maintained. Thank you!"
+msgstr "WP Reset'i kullanıyor ve beğeniyorsanız, <b>lütfen WordPress.org'da puanlayın</b>. Bu sadece bir saniyenizi alır ve eklentinin bakımını yapmamıza yardımcı olur. Teşekkür ederiz!"
+
+#: wp-reset.php:390
+msgid "Resetting in progress. Please wait."
+msgstr "Sıfırlama işlemi devam ediyor. Lütfen bekleyin."
+
+#: wp-reset.php:384
+msgid "OK"
+msgstr "Tamam"
+
+#: wp-reset.php:381
+msgid "Please type \"reset\" in the confirmation field."
+msgstr "Lütfen onay alanına \"reset\" yazınız."
+
+#: wp-reset.php:1229
+msgid "Get help"
+msgstr "Yardım al"
+
+#: wp-reset.php:1230
+msgid "Plugin Homepage"
+msgstr "Eklenti ana sayfası"
+
+#: wp-reset.php:375
+msgid "An undocumented error has occurred. Please refresh the page and try again."
+msgstr "Belgelenmemiş bir hata oluştu. Lütfen sayfayı yenileyip yeniden deneyin."
+
+#: wp-reset.php:383
+msgid "Cancel"
+msgstr "İptal et"
+
+#. translators: %1$s is replaced with the current user's username, %2$s is
+#. replaced with the URL to WP Reset settings page
+#: wp-reset.php:1297
+msgid "<b>Site has been successfully reset to default settings.</b><br>User \"%1$s\" was restored with the password unchanged. Open <a href=\"%2$s\">WP Reset</a> to do another reset."
+msgstr "<b>Site varsayılan ayarlara başarıyla sıfırlandı.</b><br>\"%1$s\" kullanıcısı parolası değiştirilmeden geri yüklendi. Başka bir sıfırlama yapmak için <a href=\"%2$s\">WP Reset'i</a> açın."
+
+#: wp-reset.php:389
+msgid "Click \"Cancel\" to abort."
+msgstr "İptal etmek için \"İptal\"e tıklayın."
+
+#: wp-reset.php:1453
+msgid "Reset"
+msgstr "Sıfırla"
+
+#: wp-reset.php:1705
+msgid "Type in \"reset\""
+msgstr "\"reset\" yazın"
+
+#. Author of the plugin
+#: wp-reset.php
+msgid "WebFactory Ltd"
+msgstr "WebFactory Ltd"
+
+#. Author URI of the plugin
+#: wp-reset.php
+msgid "https://www.webfactoryltd.com/"
+msgstr "https://www.webfactoryltd.com/"
+
+#. Plugin Name of the plugin
+#: wp-reset.php wp-reset.php:248 wp-reset.php:377 wp-reset.php:1442
+msgid "WP Reset"
+msgstr "WP Reset"
+
+#: wp-reset.php:1670
+msgid "site title, WordPress URL, site URL, site language, search engine visibility and current user will always be restored"
+msgstr "site başlığı, WordPress URL'si, site URL'si, site dili, arama motoru görünürlüğü ve mevcut kullanıcı her zaman geri yüklenir"
+
+#: wp-reset.php:1169
+msgid "<b>Invalid confirmation code.</b> Please type \"reset\" in the confirmation field."
+msgstr "<b>Geçersiz onay kodu.</b> Lütfen onay alanına \"reset\" yazın."
+
+#: wp-reset.php:1271
+msgid "Visit WP Reset page for more info"
+msgstr "Daha fazla bilgi için WP Reset sayfasını ziyaret edin"
+
+#: wp-reset.php:385
+msgid "Reset WordPress"
+msgstr "WordPress'i sıfırla"
+
+#: wp-reset.php:1163
+msgid "Something went wrong. Please refresh the page and try again."
+msgstr "Bir şeyler ters gitti. Lütfen sayfayı yenileyin ve yeniden deneyin."
+
+#: wp-reset.php:1671
+msgid "you will be logged out, automatically logged back in and taken to the admin dashboard"
+msgstr "oturumu kapatacak, otomatik olarak tekrar oturum açacak ve yönetici başlangıç ekranına yönlendirileceksiniz"
